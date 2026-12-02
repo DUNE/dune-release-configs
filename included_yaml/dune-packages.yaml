@@ -65,7 +65,7 @@ packages:
     - cxxstd=17
   geant4reweight:
     require:
-    - "@01.21"
+    - "@01.24"
   genie:
     require:
     - "@3.06.02"
@@ -76,7 +76,7 @@ packages:
     - cxxstd=17
   nusystematics:
     require:
-    - "@1.05.07"
+    - "@1.08.00"
   py-tensorflow:
     require:
     - +cuda
@@ -96,7 +96,7 @@ packages:
       "@7:"
   systematicstools:
     require:
-    - "@01.04.04"
+    - "@01.06.00"
   xrootd:
     require:
     - +python
