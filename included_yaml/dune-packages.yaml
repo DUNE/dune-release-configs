@@ -66,6 +66,9 @@ packages:
   geant4reweight:
     require:
     - "@01.21"
+  genie:
+    require:
+    - "@3.06.02"
   grpc:
     require:
     - build_type=RelWithDebInfo
