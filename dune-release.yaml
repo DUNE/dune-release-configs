@@ -55,14 +55,14 @@ spack:
 
   upstreams:
     cvmfs-larsoft:
-      install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/opt/spack
+      install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.2.2/opt/spack
 
   concretizer:
     unify: true
     reuse:
       from:
       - type: environment
-        path: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/var/spack/environments/larsoft-v10_32_00-unified-cuda-python-3_11-trimmed-rc1
+        path: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.2.2/var/spack/environments/larsoft-v11_00_00-python-3_11-rc1
 
   packages:
     all:
