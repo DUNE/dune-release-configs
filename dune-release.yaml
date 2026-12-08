@@ -7,7 +7,7 @@ spack:
 
   # DUNE
   - git: https://github.com/DUNE/dune-release-configs
-    tag: main
+    branch: dunesw-11.00.00d00
     paths:
     - included_yaml/dune-packages.yaml
     - included_yaml/dune-specs.yaml
