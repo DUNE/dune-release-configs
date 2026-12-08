@@ -57,26 +57,11 @@ packages:
   cuda:
     require:
     - "@12.6"
-  geant4:
-    require:
-    - "@11.2.2"
-    - build_type=RelWithDebInfo
-    - generator=ninja
-    - cxxstd=17
-  geant4reweight:
-    require:
-    - "@01.24"
-  genie:
-    require:
-    - "@3.06.02"
   grpc:
     require:
     - build_type=RelWithDebInfo
     - generator=ninja
     - cxxstd=17
-  nusystematics:
-    require:
-    - "@1.08.00"
   py-tensorflow:
     require:
     - +cuda
@@ -94,9 +79,6 @@ packages:
   snakemake:
     require:
       "@7:"
-  systematicstools:
-    require:
-    - "@01.06.00"
   xrootd:
     require:
     - +python
