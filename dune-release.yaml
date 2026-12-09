@@ -77,6 +77,3 @@ spack:
       - cxxstd=20
       target:
       - x86_64_v3
-    ppfx:
-      require:
-      - "@:2"
