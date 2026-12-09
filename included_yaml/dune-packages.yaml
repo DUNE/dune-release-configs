@@ -57,11 +57,6 @@ packages:
   cuda:
     require:
     - "@12.6"
-  grpc:
-    require:
-    - build_type=RelWithDebInfo
-    - generator=ninja
-    - cxxstd=17
   py-tensorflow:
     require:
     - +cuda
