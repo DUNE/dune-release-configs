@@ -33,7 +33,7 @@ spack:
   - git: https://github.com/art-framework-suite/art-release-configs
     tag: art-3.15.01
     paths:
-    - included_yaml/gcc-12-toolchain.yaml
+    - included_yaml/gcc-13-toolchain.yaml
     - included_yaml/packages-art.yaml
     - included_yaml/specs-art.yaml
     persist: true
