@@ -15,7 +15,7 @@ packages:
     - "@11.00.00d00"
   dunedaqdataformats:
     require:
-    - "@4.4.5"
+    - "@4.4.6"
   dunedataprep:
     require:
     - "@11.00.00d00"
