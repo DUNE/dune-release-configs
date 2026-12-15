@@ -64,6 +64,7 @@ source $SPACK_INSTANCE/setup-env.sh
 cd $SPACK_ROOT
 git pull
 spack repo update
+for ext in $SPACK_ROOT/var/spack/extensions/*; do git -C $ext pull; done
 wget $BUILD_ARTIFACT/env/spack.lock -O ./spack.lock
 spack env create $ENV_NAME spack.lock
 rm spack.lock
