@@ -7,7 +7,7 @@ spack:
 
   # DUNE
   - git: https://github.com/DUNE/dune-release-configs
-    tag: dunesw-10.32.00d01-justin-01.06.05
+    branch: main
     paths:
     - included_yaml/dune-packages.yaml
     - included_yaml/dune-specs.yaml
@@ -15,7 +15,7 @@ spack:
 
   # LArSoft
   - git: https://github.com/LArSoft/larsoft-release-configs
-    tag: larsoft-10.32.00
+    tag: larsoft-11.00.00
     paths:
     - included_yaml/larsoft-packages.yaml
     - included_yaml/larsoft-specs.yaml
@@ -23,7 +23,7 @@ spack:
 
   # NuSoftHEP
   - git: https://github.com/NuSoftHEP/nusofthep-release-configs
-    tag: nusofthep-3.22.02
+    tag: nusofthep-3.24.01
     paths:
     - included_yaml/nusofthep-packages.yaml
     - included_yaml/nusofthep-specs.yaml
@@ -31,9 +31,9 @@ spack:
 
   # art
   - git: https://github.com/art-framework-suite/art-release-configs
-    tag: art-3.14.04
+    tag: art-3.15.01
     paths:
-    - included_yaml/gcc-12-toolchain.yaml
+    - included_yaml/gcc-13-toolchain.yaml
     - included_yaml/packages-art.yaml
     - included_yaml/specs-art.yaml
     persist: true
@@ -53,16 +53,16 @@ spack:
     - $specs_art
     - $fife_specs
 
-  upstreams:
-    cvmfs-larsoft:
-      install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/opt/spack
+  # upstreams:
+  #   cvmfs-larsoft:
+  #     install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/opt/spack
 
   concretizer:
     unify: true
-    reuse:
-      from:
-      - type: environment
-        path: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/var/spack/environments/larsoft-v10_32_00-unified-cuda-python-3_11-trimmed-rc1
+    # reuse:
+    #   from:
+    #   - type: environment
+    #     path: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/var/spack/environments/larsoft-v11_00_00-unified-cuda-python-3_11-trimmed-rc2
 
   packages:
     all:
@@ -74,9 +74,6 @@ spack:
       variants:
       - generator=ninja
       - build_type=Release
-      - cxxstd=17
+      - cxxstd=20
       target:
       - x86_64_v3
-    ppfx:
-      require:
-      - "@:2"
