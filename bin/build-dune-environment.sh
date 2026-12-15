@@ -80,7 +80,7 @@ mkdir $SPACK_ENV
 cp $DUNE_RELEASE_CONFIGS_DIR/dune-release.yaml $SPACK_ENV/spack.yaml
 spack env activate $SPACK_ENV
 spack --disable-locks concretize
-spack install --fail-fast
+spack install --include-build-deps --fail-fast
 
 # export to buildcache
 if [[ ! -v GPG_KEY ]]; then
