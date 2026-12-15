@@ -53,9 +53,9 @@ spack:
     - $specs_art
     - $fife_specs
 
-  upstreams:
-    cvmfs-larsoft:
-      install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/opt/spack
+  # upstreams:
+  #   cvmfs-larsoft:
+  #     install_tree: /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v1.1.1/opt/spack
 
   concretizer:
     unify: true
