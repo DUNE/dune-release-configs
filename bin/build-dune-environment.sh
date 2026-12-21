@@ -73,6 +73,9 @@ source $SPACK_ROOT/setup-env.sh
 spack mirror add --scope site --type source scisoft_mirror_source \
   https://scisoft.fnal.gov/scisoft/spack-mirror/spack-packages/sources
 
+# temporary phlex hack to build gcc 15
+spack install gcc@15
+
 # clone and set up DUNE development environment
 git clone -b $DUNE_RELEASE $DUNE_RELEASE_CONFIGS_REPO $DUNE_RELEASE_CONFIGS_DIR
 
