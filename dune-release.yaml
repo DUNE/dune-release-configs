@@ -30,6 +30,6 @@ spack:
       variants:
       - generator=ninja
       - build_type=Release
-      - cxxstd=20
+      - cxxstd=23
       target:
       - x86_64_v3
