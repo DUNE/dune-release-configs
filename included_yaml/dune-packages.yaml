@@ -3,77 +3,63 @@ packages:
   # DUNE packages
   duneana:
     require:
-    - "@=10.20.09d02"
+    - "@11.01.00d00"
   duneanaobj:
     require:
-    - "@=03.15.00"
+    - "@03.16.00"
   dunecalib:
     require:
-    - "@=10.20.09d02"
+    - "@11.01.00d00"
   dunecore:
     require:
-    - "@=10.20.09d02"
+    - "@11.01.00d00"
   dunedaqdataformats:
     require:
-    - "@=4.4.5"
+    - "@4.4.6"
   dunedataprep:
     require:
-    - "@=10.20.09d02"
+    - "@11.01.00d00"
   dunedetdataformats:
     require:
-    - "@=4.4.6"
+    - "@4.4.6"
   duneexamples:
     require:
-    - "@=10.20.09d02"
+    - "@11.01.00d00"
   duneopdet:
     require:
-    - "@=10.20.09d02"
+    - "@11.01.00d00"
   dunepdlegacy:
     require:
-    - "@=1.01.05"
+    - "@1.01.05"
   duneprototypes:
     require:
-    - "@=10.20.09d02"
+    - "@11.01.00d00"
   dunereco:
     require:
-    - "@=10.20.09d02"
+    - "@11.01.00d00"
   dunesim:
     require:
-    - "@=10.20.09d02"
+    - "@11.01.00d00"
   dunesw:
     require:
-    - "@=10.20.09d02"
+    - "@11.01.00d00"
   duneutil:
     require:
-    - "@=10.20.09d02"
+    - "@11.01.00d00"
   protoduneana:
     require:
-    - "@=10.20.09d02"
+    - "@11.01.00d00"
+  justin:
+    require:
+    - "@01.06.05"
 
   # external dependencies
   cuda:
     require:
     - "@12.6"
-  geant4:
-    require:
-    - "@=11.2.2"
-    - build_type=RelWithDebInfo
-    - generator=ninja
-    - cxxstd=17
-  geant4reweight:
-    require:
-    - "@=01.21.02"
-  grpc:
-    require:
-    - build_type=RelWithDebInfo
-    - generator=ninja
-    - cxxstd=17
   phlex:
     require:
-    - "@0.4.1"
-  nusystematics:
-    require:
-    - "@=1.05.07"
+    - "@0.4.3"
   py-tensorflow:
     require:
     - +cuda
@@ -91,6 +77,6 @@ packages:
   snakemake:
     require:
       "@7:"
-  systematicstools:
+  xrootd:
     require:
-    - "@=01.04.04"
+    - +python
