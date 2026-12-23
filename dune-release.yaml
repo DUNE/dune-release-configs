@@ -10,11 +10,14 @@ spack:
     branch: phlex
     paths:
     - included_yaml/gcc-15-toolchain.yaml
+    - included_yaml/phlex-packages.yaml
+    - included_yaml/phlex-specs.yaml
     - included_yaml/dune-packages.yaml
     - included_yaml/dune-specs.yaml
     persist: true
 
   specs:
+    - $specs_phlex
     - $specs_dune
 
   concretizer:

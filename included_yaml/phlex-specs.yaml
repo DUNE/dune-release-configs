@@ -1,0 +1,3 @@
+definitions:
+- specs_phlex:
+  - phlex %build_compiler

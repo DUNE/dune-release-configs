@@ -1,3 +1,2 @@
 definitions:
-- specs_dune:
-  - phlex %build_compiler
+- specs_dune: []

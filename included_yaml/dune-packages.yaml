@@ -57,9 +57,6 @@ packages:
   cuda:
     require:
     - "@12.6"
-  phlex:
-    require:
-    - "@0.4.3"
   py-tensorflow:
     require:
     - +cuda

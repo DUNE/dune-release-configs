@@ -1,0 +1,7 @@
+packages:
+  phlex:
+    require:
+    - "@0.4.3"
+  tbb:
+    require:
+    - builtin.intel-oneapi-tbb
