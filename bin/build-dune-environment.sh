@@ -83,8 +83,6 @@ mkdir $SPACK_ENV
 cp $DUNE_RELEASE_CONFIGS_DIR/dune-release.yaml $SPACK_ENV/spack.yaml
 spack env activate $SPACK_ENV
 spack --disable-locks concretize
-spack install --fail-fast --only dependencies intel-tbb
-spack install --fail-fast -j1 intel-tbb # install tbb serially
 spack install --fail-fast --include-build-deps
 
 # export to buildcache
